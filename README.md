@@ -11,8 +11,6 @@ Si vous utilisez ce code ou cette recherche, merci de citer notre article :
 
 ---
 
-This repository contains the open-source code and simulated data for reconstructing aortic velocity fields from standard cardiac cine-MRI, as described in our paper.
-
 ## Abstract
 
 **Background:** Accurate reconstruction of aortic velocity fields from standard cardiac cine-MRI, without specialised Phase-Contrast acquisition, offers a cost-effective pathway to hemodynamic assessment of Abdominal Aortic Aneurysm (AAA). Prior work demonstrated the feasibility of this approach using Pyramidal Lucas–Kanade (PLK) sparse optical flow with manual lumen segmentation, identifying three open limitations: (i) single-patient validation, (ii) manual segmentation bottleneck, and (iii) absence of Phase-Contrast MRI (PC-MRI) ground truth.
@@ -24,13 +22,6 @@ This repository contains the open-source code and simulated data for reconstruct
 **Conclusion:** The proposed pipeline resolves the principal limitations of PLK-based cine-MRI hemodynamics and achieves PC-MRI-level agreement on velocity magnitudes, opening a route to non-invasive AAA hemodynamic assessment from routinely acquired sequences without additional protocol cost. All code and simulated data are released as open-source.
 
 ---
-
-## Repository Content
-
-*   **U-Net Segmentation:** Code for the automated lumen segmentation trained on simulated frames.
-*   **RAFT Dense Optical Flow:** Implementation of the dense tracking pipeline for pixel-wise displacement vectors.
-*   **Simulated Data:** Cohort of simulated short-axis and long-axis sequences used for validation.
-*   **Validation Scripts:** Tools to evaluate results against FEM ground-truth and PC-MRI measurements.
 
 ## Keywords
 `optical flow` • `RAFT` • `U-Net` • `cine-MRI` • `abdominal aortic aneurysm` • `velocity field reconstruction` • `hemodynamics` • `PC-MRI validation`
