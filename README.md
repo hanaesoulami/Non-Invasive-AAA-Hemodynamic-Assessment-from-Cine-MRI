@@ -6,8 +6,8 @@ Si vous utilisez ce code ou cette recherche, merci de citer notre article :
 
 - **From Sparse to Dense: Deep Learning Segmentation and RAFT Optical Flow for Automated Hemodynamic Velocity Field Reconstruction in Abdominal Aortic Aneurysm Cine-MRI**
  — *Hanae SOULAMI* (2021)
-* [Consulter la version officielle sur Zenodo](https://zenodo.org/records/21005718)
-* [Consulter sur Academia.edu](https://www.academia.edu/169346642/Dense_Optical_Flow_and_U_Net_Segmentation_for_Automated_Circumferential_Strain_Mapping_in_Abdominal_Aortic_Aneurysms)
+* [Consulter la version officielle sur Zenodo](https://zenodo.org/records/21034480)
+* [Consulter sur Academia.edu](https://www.academia.edu/169383056/From_Sparse_to_Dense_Deep_Learning_Segmentation_and_RAFT_Optical_Flow_for_Automated_Hemodynamic_Velocity_Field_Reconstruction_in_Abdominal_Aortic_Aneurysm_Cine_MRI)
 
 ---
 
